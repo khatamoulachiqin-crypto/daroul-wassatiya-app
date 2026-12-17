@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Daroul Wassatiya</string>
+    <string name="title_activity_main">Daroul Wassatiya</string>
+    <string name="package_name">org.daroulwassatiya.app</string>
+    <string name="custom_url_scheme">org.daroulwassatiya.app</string>
+</resources>

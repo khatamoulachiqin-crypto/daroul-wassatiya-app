@@ -1,0 +1,2 @@
+# daroul-wassatiya-app
+الخطباء 

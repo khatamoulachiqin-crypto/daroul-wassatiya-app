@@ -815,7 +815,7 @@ const hasJaji = () => Object.values(S.raw.preachers).some((p) => p.name === 'ج�
    ملاحظة: هذه الصلاحيات تعمل داخل التطبيق. من يملك رابط التحرير كمساهم يستطيع
    الكتابة مباشرة إلى البيانات، لذا شارك الرابط بصلاحية «مساهم» مع الموثوقين فقط. */
 const SESS = 'dwv-session';
-const SEC_LABELS = { sched: 'الجدول', pre: 'الخطباء', log: 'السجل', rep: 'التقارير', set: 'الإعدادات' };
+const SEC_LABELS = { sched: 'الجدول', pre: 'الخطباء', log: 'السجل', rep: 'التقارير', imam: 'الأئمة', set: 'الإعدادات' };
 const SECMAP = { preachers: 'pre', weeks: 'sched', occasions: 'sched', settings: 'set' };
 const DIR = { username: 'lion', name: 'المدير' };
 let ME = null; // { username, name, role: 'director' | 'user', perms }
@@ -1928,7 +1928,7 @@ function tableText() {
   }).join('\n');
 }
 function saveRam(patch) {
-  return put('settings', 'imams', { ...ramRec(), ...patch, updatedAt: nowISO() }, 'set');
+  return put('settings', 'imams', { ...ramRec(), ...patch, updatedAt: nowISO() }, 'imam');
 }
 function startScroll() {
   stopScroll();
